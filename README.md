@@ -124,6 +124,7 @@ _A curated[^curation_details] list of awesome resources on human judgment foreca
 
 1. [Python sklearn.calibration](https://scikit-learn.org/stable/modules/calibration.html): Machine learning calibration tools including calibration curves, Platt scaling, and isotonic regression for assessing probabilistic predictions.
 2. [Brier Score Calculator](https://goodjudgment.com/brier-score-calculator/): Simple web calculator from Good Judgment Inc for computing Brier scores from forecasts and outcomes.
+3. [Sloppy Stakes Calibration Scorer](https://sloppystakes.co/edge/calibration-scorer): Free browser tool that groups yes/no forecasts from a CSV by time to close and calculates a Brier score for each group.
 
 ## Prediction Markets
 
