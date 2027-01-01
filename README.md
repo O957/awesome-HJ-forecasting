@@ -2,7 +2,7 @@
 
 A curated[^curation_details] list of awesome resources on human judgment forecasting[^definition_human_judgment_forecasting].
 
-![](./assets/hj.png) [^image_attribution]
+![](./assets/hj.jpg) [^image_attribution]
 
 [^definition_human_judgment_forecasting]: (from Wikipedia, see citation at the bottom) **Forecasting** is the process of making predictions about the future based on past and present data. Human judgment forecasting involves making probabilistic predictions about future events using systematic methods, calibrated probability assessments, and aggregation techniques. Research has shown that properly trained forecasters using structured approaches can outperform domain experts, prediction markets, and even intelligence analysts with classified information. The field draws on cognitive psychology, decision science, and behavioral economics to understand and improve predictive accuracy. CITATION: Wikipedia contributors. "Forecasting." Wikipedia. <https://en.wikipedia.org/wiki/Forecasting>.
 
